@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cachbv1oax8o2"
+path="res://.godot/imported/Sleigh Ride - U.S. Navy Band.mp3-d938c862552ae514589218ab7bf107cc.mp3str"
+
+[deps]
+
+source_file="res://Sleigh Ride - U.S. Navy Band.mp3"
+dest_files=["res://.godot/imported/Sleigh Ride - U.S. Navy Band.mp3-d938c862552ae514589218ab7bf107cc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bxx4hvn0jmp2l"]
+
+[ext_resource type="Script" uid="uid://c5ooga7osar3x" path="res://icicles.gd" id="1_2retr"]
+[ext_resource type="Texture2D" uid="uid://gy633vina2wq" path="res://Gemini_Generated_Image_f74ce2120702f781.png" id="2_bkk38"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dv0a8"]
+size = Vector2(48, 396)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diqju"]
+size = Vector2(48.000008, 393)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ivxb"]
+size = Vector2(11, 220)
+
+[node name="Icicles" type="Node2D" unique_id=1056222615]
+script = ExtResource("1_2retr")
+
+[node name="TopIcicle" type="StaticBody2D" parent="." unique_id=150354551]
+position = Vector2(0, -310)
+
+[node name="GeminiGeneratedImageF74Ce2120702f781" type="Sprite2D" parent="TopIcicle" unique_id=1052408461]
+position = Vector2(2.375002, 0.49996072)
+scale = Vector2(0.32804877, 0.31171873)
+texture = ExtResource("2_bkk38")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=830081997]
+position = Vector2(2, -2)
+shape = SubResource("RectangleShape2D_dv0a8")
+
+[node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=545967751]
+
+[node name="GeminiGeneratedImageF74Ce2120702f781" type="Sprite2D" parent="BottomIcicle" unique_id=1084121511]
+position = Vector2(1.9073486e-06, 312)
+scale = Vector2(0.32560974, 0.31210935)
+texture = ExtResource("2_bkk38")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomIcicle" unique_id=927830778]
+position = Vector2(-2.3841858e-07, 313.5)
+scale = Vector2(0.99999994, 1)
+shape = SubResource("RectangleShape2D_diqju")
+
+[node name="ScoreZone" type="Area2D" parent="." unique_id=933045098]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=1735153683]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_5ivxb")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]

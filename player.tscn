@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://j06ltcu4ro2n"]
+
+[ext_resource type="Script" uid="uid://vnjtaurayx6m" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://bh25qrldheiwu" path="res://Gemini_Generated_Image_7d85f31a59921470.png" id="2_onrkg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_552j8"]
+size = Vector2(37, 40)
+
+[node name="Player" type="CharacterBody2D" unique_id=1402682506]
+motion_mode = 1
+script = ExtResource("1_4flbx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1600600189]
+position = Vector2(-34.249844, 320.60223)
+scale = Vector2(0.0986504, 0.083873816)
+texture = ExtResource("2_onrkg")
+region_enabled = true
+region_rect = Rect2(217.818, 177.31918, 593.1632, 701.43896)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1290020514]
+position = Vector2(-26.5, 319)
+shape = SubResource("RectangleShape2D_552j8")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=167696980]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640

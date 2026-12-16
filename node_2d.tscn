@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bepn2q1d2tbj1"]
+
+[ext_resource type="Script" uid="uid://vnjtaurayx6m" path="res://player.gd" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1058655402]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1402682506]
+motion_mode = 1
+script = ExtResource("1_wtcfe")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=910517476]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1290020514]
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=167696980]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
